@@ -6,7 +6,20 @@
 5. 关于梯度下降和反向传播的实际意义：https://zhuanlan.zhihu.com/p/353710359
 6. ML重要概念：梯度（Gradient）与梯度下降法（Gradient Descent）：https://blog.csdn.net/walilk/article/details/50978864
 7. 重磅 | AI 圣经 PRML《模式识别与机器学习》官方开源了！：https://zhuanlan.zhihu.com/p/51452802
-8. 
+8. ridge regression岭回归？
+9. 傅里叶分析之掐死教程：https://zhuanlan.zhihu.com/p/19763358?from=singlemessage&isappinstalled=1
+10. OpenCV计算机视觉学习（10）——图像变换（傅里叶变换，高通滤波，低通滤波）：https://www.cnblogs.com/wj-1314/p/11983496.html
+11. 简洁透彻讲解傅立叶变换及其在AI中的应用：http://blog.itpub.net/69946223/viewspace-2685922/
+12. 
+13. 
+14. 
+15. 
+16. 
+
+
+
+
+
 
 
 
