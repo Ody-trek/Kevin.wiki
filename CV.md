@@ -11,7 +11,7 @@
 10. OpenCV计算机视觉学习（10）——图像变换（傅里叶变换，高通滤波，低通滤波）：https://www.cnblogs.com/wj-1314/p/11983496.html
 11. 简洁透彻讲解傅立叶变换及其在AI中的应用：http://blog.itpub.net/69946223/viewspace-2685922/
 12. 验证集和测试集的区别：https://www.cnblogs.com/cindycindy/p/13727208.html
-13. 
+13. 感知机（Perceptron）-----最详细记录感知机：https://blog.csdn.net/m0_37957160/article/details/113922919
 14. 
 15. 
 16. 
