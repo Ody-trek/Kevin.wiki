@@ -12,7 +12,7 @@
 11. 简洁透彻讲解傅立叶变换及其在AI中的应用：http://blog.itpub.net/69946223/viewspace-2685922/
 12. 验证集和测试集的区别：https://www.cnblogs.com/cindycindy/p/13727208.html
 13. 感知机（Perceptron）-----最详细记录感知机：https://blog.csdn.net/m0_37957160/article/details/113922919
-14. 
+14. 梯度消失：https://zhuanlan.zhihu.com/p/268007336
 15. 
 16. 
 
