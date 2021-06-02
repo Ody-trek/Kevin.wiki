@@ -13,8 +13,17 @@
 12. 验证集和测试集的区别：https://www.cnblogs.com/cindycindy/p/13727208.html
 13. 感知机（Perceptron）-----最详细记录感知机：https://blog.csdn.net/m0_37957160/article/details/113922919
 14. 梯度消失：https://zhuanlan.zhihu.com/p/268007336
-15. 
+15. 一文看懂卷积神经网络CNN：https://www.jianshu.com/p/3192e884e18d
 16. 
+17. 
+18. 
+19. 
+20. 
+21. 
+22. 
+23. 
+24. 
+25. 
 
 
 
