@@ -14,7 +14,7 @@
 13. 感知机（Perceptron）-----最详细记录感知机：https://blog.csdn.net/m0_37957160/article/details/113922919
 14. 梯度消失：https://zhuanlan.zhihu.com/p/268007336
 15. 一文看懂卷积神经网络CNN：https://www.jianshu.com/p/3192e884e18d
-16. 
+16. NLP学习笔记21-逻辑回归2：决策边界，目标函数,凸函数，梯度下降：https://blog.csdn.net/bohu83/article/details/113753463
 17. 
 18. 
 19. 
