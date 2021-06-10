@@ -18,9 +18,9 @@
 17. 机器学习之MCMC算法：https://www.cnblogs.com/jiangxinyang/p/9359276.html
 18. 机器学习初学者系列：https://www.zhihu.com/column/c_1020983343705202688
 19. 为什么计算损失函数最优值采用梯度下降算法而不是直接求导等于0的深度解释：https://blog.csdn.net/qq_41800366/article/details/86600893
-20. 
-21. 
-22. 
+20. EfficientNet论文解读：https://zhuanlan.zhihu.com/p/70369784
+21. 全连接层之前不同分类用的特征都一样?只在最后FC层完成分类?
+22. 机器学习为什么非线性越多越好？
 23. 
 24. 
 25. 
