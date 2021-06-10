@@ -16,7 +16,7 @@
 15. 一文看懂卷积神经网络CNN：https://www.jianshu.com/p/3192e884e18d
 16. NLP学习笔记21-逻辑回归2：决策边界，目标函数,凸函数，梯度下降：https://blog.csdn.net/bohu83/article/details/113753463
 17. 机器学习之MCMC算法：https://www.cnblogs.com/jiangxinyang/p/9359276.html
-18. 
+18. 机器学习初学者系列：https://www.zhihu.com/column/c_1020983343705202688
 19. 
 20. 
 21. 
