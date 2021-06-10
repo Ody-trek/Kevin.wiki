@@ -21,7 +21,7 @@
 20. EfficientNet论文解读：https://zhuanlan.zhihu.com/p/70369784
 21. 全连接层之前不同分类用的特征都一样?只在最后FC层完成分类?
 22. 机器学习为什么非线性越多越好？
-23. 
+23. 如何理解全连接层：https://www.cnblogs.com/duodushuduokanbao/p/10669010.html
 24. 
 25. 
 
