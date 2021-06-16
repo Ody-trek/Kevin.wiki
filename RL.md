@@ -1,5 +1,5 @@
 1. 通过 Q-learning 深入理解强化学习：https://baijiahao.baidu.com/s?id=1597978859962737001&wfr=spider&for=pc
-2. 
+2. Policy Gradient Algorithms: https://lilianweng.github.io/lil-log/2018/04/08/policy-gradient-algorithms.html#what-is-policy-gradient
 3. 
 4. 
 5. 
