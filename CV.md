@@ -24,7 +24,18 @@
 22. 机器学习为什么非线性越多越好？
 23. 如何理解全连接层：https://www.cnblogs.com/duodushuduokanbao/p/10669010.html
 24. PSS: https://news.ifeng.com/a/20170428/51022980_0.shtml
-25. 
+25. 模型可解释性差？你考虑了各种不确定性了吗？：https://www.leiphone.com/category/ai/P6pPRMWpNt4dHCk0.html
+26. 
+27. 
+28. 
+29. 
+30. 
+31. 
+32. 
+33. 
+34. 
+35. 
+
 
 
 
