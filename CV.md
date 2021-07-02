@@ -26,7 +26,7 @@
 24. PSS: https://news.ifeng.com/a/20170428/51022980_0.shtml
 25. 模型可解释性差？你考虑了各种不确定性了吗？（good web）：https://www.leiphone.com/category/ai/P6pPRMWpNt4dHCk0.html
 26. 贝叶斯视角下的神经网络：https://medium.com/@inbarnaor/neural-networks-from-a-bayesian-perspective-f665b323fd36
-27. 
+27. Clustering（scikit-learn）：https://scikit-learn.org/stable/modules/clustering.html#clustering
 28. 
 29. 
 30. 
