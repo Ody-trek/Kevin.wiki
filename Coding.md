@@ -2,7 +2,7 @@
 2. Keras vs PyTorch vs scikit-learn: https://stackshare.io/stackups/keras-vs-pytorch-vs-scikit-learn#pros
 3. parallel processing：https://searchdatacenter.techtarget.com/definition/parallel-processing
 4. Parallel Computing — Upgrade Your Data Science with GPU Computing：https://towardsdatascience.com/parallel-computing-upgrade-your-data-science-with-a-gpu-bba1cc007c24
-5. 
+5. Which GPU(s) to Get for Deep Learning: My Experience and Advice for Using GPUs in Deep Learning：https://timdettmers.com/2020/09/07/which-gpu-for-deep-learning/
 6. 
 7. 
 8. 
