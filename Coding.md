@@ -3,7 +3,7 @@
 3. parallel processing：https://searchdatacenter.techtarget.com/definition/parallel-processing
 4. Parallel Computing — Upgrade Your Data Science with GPU Computing：https://towardsdatascience.com/parallel-computing-upgrade-your-data-science-with-a-gpu-bba1cc007c24
 5. Which GPU(s) to Get for Deep Learning: My Experience and Advice for Using GPUs in Deep Learning：https://timdettmers.com/2020/09/07/which-gpu-for-deep-learning/
-6. 
+6. 详解GPU技术关键参数和应用场景: https://biz.51cto.com/art/201912/608622.htm
 7. 
 8. 
 9. 
