@@ -2,7 +2,7 @@
    (2)在自己的领域找论文看，别想做什么CVPR的集大成者，如果你是CVPR oral大神，那么当我这条没说过。
    (3)哪里有CVPR论文分享会就去听，听原作者自己讲一个小时，比自己看一礼拜更管用。如果没有现场版，看看视频也是好的。
    https://blog.csdn.net/leviopku/article/details/80783301
-2. 如何找机器学习论文（知乎）：https://www.zhihu.com/search?type=content&q=%E5%A6%82%E4%BD%95%E6%89%BE%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E8%AE%BA%E6%96%87;
+2. 如何找机器学习论文（知乎）：https://www.zhihu.com/search?type=content&q=%E5%A6%82%E4%BD%95%E6%89%BE%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E8%AE%BA%E6%96%87;           
 https://www.zhihu.com/question/31555786/answer/70089489
 3. 
 4. 
