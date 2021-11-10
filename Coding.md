@@ -7,3 +7,6 @@
 7. 
 8. 
 9. 
+
+Git：
+两种方法上传本地文件到github： https://www.jianshu.com/p/c70ca3a02087
