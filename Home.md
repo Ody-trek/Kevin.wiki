@@ -4,5 +4,3 @@
 自然辨证法是马克思主义的重要组成部分,其研究对象是自然界发展和科学技术发展的一般规律、人类改造自然的一般方法以及科学技术在社会发展中的作用。自然辨证法的创立与发展同哲学与科学技术的进步密切相关，是马克思主义关于科学与社会关系的已有成果的概括和总结。
 自然辨证法告诉我们，科学技术方法是关于科学技术研究中常用的一般方法，包括有适用某些学科的特殊研究方法、适用于各门自然科学或技术科学的一般研究方法即适用于自然科学、社会科学、思维科学的普遍研究方法。
 自然辨证法是研究认识自然、改造自然的方法论，总体上划分为自然观、科学技术观和科学技术方法论三大部分。
-
-https://www.lib.uec.ac.jp/opac/volume/246042?current=1&q=Machine+Learning%3A+A+Probabilistic+Perspective&total=4&trans_url=%2Fopac%2Fsearch%3Fcount%3D10%26defaultpage%3D1%26defaulttarget%3Dlocal%26order%3Dyear_d%26q%3DMachine%2BLearning%253A%2BA%2BProbabilistic%2BPerspective
