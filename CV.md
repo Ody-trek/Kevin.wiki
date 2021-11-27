@@ -31,7 +31,7 @@ scikit-learn 中文版：https://sklearn.apachecn.org/
 28. scikit-learn：https://scikit-learn.org/stable/
 29. 稀疏编码 Sparse Coding：https://cloud.tencent.com/developer/article/1409583
 30. 逻辑回归、决策树和支持向量机的区别：http://www.uml.org.cn/sjjmwj/2015121010.asp
-31. 
+31. ML-NLP：https://github.com/NLP-LOVE/ML-NLP
 32. 
 33. 
 34. 
