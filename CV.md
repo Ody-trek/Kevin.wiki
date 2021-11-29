@@ -37,6 +37,12 @@ scikit-learn 中文版：https://sklearn.apachecn.org/
 34. 
 35. 
 
+matplotlib绘图：
+figure axes的区别：https://blog.csdn.net/qq_31347869/article/details/104794515                   
+                  https://blog.csdn.net/u010916338/article/details/105645599                                        
+                  https://zhuanlan.zhihu.com/p/249358181
+                  https://zhuanlan.zhihu.com/p/256505470
+
 
 
 
