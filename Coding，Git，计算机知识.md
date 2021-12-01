@@ -14,5 +14,4 @@ Git：
 
 计算机知识：
 1. 通俗易懂告诉你CPU/GPU是什么？ ：https://www.sohu.com/a/201309334_468740
-***
-详解GPU技术关键参数和应用场景: https://biz.51cto.com/art/201912/608622.htm
+2. 详解GPU技术关键参数和应用场景: https://biz.51cto.com/art/201912/608622.htm
