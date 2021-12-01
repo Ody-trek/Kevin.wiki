@@ -3,11 +3,15 @@
 3. parallel processing：https://searchdatacenter.techtarget.com/definition/parallel-processing
 4. Parallel Computing — Upgrade Your Data Science with GPU Computing：https://towardsdatascience.com/parallel-computing-upgrade-your-data-science-with-a-gpu-bba1cc007c24
 5. Which GPU(s) to Get for Deep Learning: My Experience and Advice for Using GPUs in Deep Learning：https://timdettmers.com/2020/09/07/which-gpu-for-deep-learning/
-6. 详解GPU技术关键参数和应用场景: https://biz.51cto.com/art/201912/608622.htm
-7. 深度学习中的选定主题: https://distill.pub/
-8. CS-Notes：http://www.cyc2018.xyz/                                                                                          
+6.  深度学习中的选定主题: https://distill.pub/
+8. ### CS-Notes：http://www.cyc2018.xyz/                                                                                          
              https://github.com/CyC2018/cs-notes
 9. 
 
 Git：
 两种方法上传本地文件到github： https://www.jianshu.com/p/c70ca3a02087
+
+
+计算机知识：
+通俗易懂告诉你CPU/GPU是什么？ ：https://www.sohu.com/a/201309334_468740
+详解GPU技术关键参数和应用场景: https://biz.51cto.com/art/201912/608622.htm
