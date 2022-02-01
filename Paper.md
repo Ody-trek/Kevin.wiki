@@ -5,6 +5,7 @@
 2. 如何找机器学习论文（知乎）：https://www.zhihu.com/search?type=content&q=%E5%A6%82%E4%BD%95%E6%89%BE%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E8%AE%BA%E6%96%87;                                  
 https://www.zhihu.com/question/31555786/answer/70089489
 3. 科研，论文相关：http://ycit.ysepan.com/
+          小木虫：http://muchong.com/bbs/
 4. 
 5. 
 6. 
