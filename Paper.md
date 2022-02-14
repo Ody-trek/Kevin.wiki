@@ -6,7 +6,7 @@
 https://www.zhihu.com/question/31555786/answer/70089489
 3. 科研，论文相关：http://ycit.ysepan.com/
           小木虫：http://muchong.com/bbs/   ;  http://muchong.com/
-4. 
+4. 模式识别大事件论文：https://www.jiqizhixin.com/graph/technologies/4676abd4-83e5-47a9-a955-40fe94535398
 5. 
 6. 
 7. 
