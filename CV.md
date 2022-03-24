@@ -33,7 +33,7 @@ scikit-learn 中文版：https://sklearn.apachecn.org/
 30. 逻辑回归、决策树和支持向量机的区别：http://www.uml.org.cn/sjjmwj/2015121010.asp
 31. ML-NLP：https://github.com/NLP-LOVE/ML-NLP
 32. 逻辑回归模型：https://www.cnblogs.com/sparkwen/p/3441197.html
-33. 
+33. K-Fold 交叉验证 (Cross-Validation)的理解与应用: https://www.cnblogs.com/xiaosongshine/p/10557891.html?ivk_sa=1024320u
 34. 
 35. 
 
