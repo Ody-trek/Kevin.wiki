@@ -34,8 +34,13 @@ scikit-learn 中文版：https://sklearn.apachecn.org/
 31. ML-NLP：https://github.com/NLP-LOVE/ML-NLP
 32. 逻辑回归模型：https://www.cnblogs.com/sparkwen/p/3441197.html
 33. K-Fold 交叉验证 (Cross-Validation)的理解与应用: https://www.cnblogs.com/xiaosongshine/p/10557891.html?ivk_sa=1024320u
-34. 
+34. Auto-sklearn on Windows 10 with Ubuntu Bash Shell： https://github.com/automl/auto-sklearn/issues/431
 35. 
+36. 
+37. 
+38. 
+39. 
+
 
 matplotlib绘图：
 figure axes的区别：https://blog.csdn.net/qq_31347869/article/details/104794515                   
