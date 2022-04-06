@@ -53,6 +53,7 @@ figure axes的区别：https://blog.csdn.net/qq_31347869/article/details/1047945
 https://baijiahao.baidu.com/s?id=1713584138450335810&wfr=spider&for=pc
 https://www.zhihu.com/people/hao-zhang-0214
 https://haomood.github.io/homepage/
+深度学习视频理解: https://item.jd.com/13441218.html#
 
 
 
