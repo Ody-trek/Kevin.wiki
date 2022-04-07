@@ -56,6 +56,11 @@ https://haomood.github.io/homepage/   ;
 深度学习视频理解: https://item.jd.com/13441218.html#
 
 
+AutoML：
+AttributeError: 'AutoSklearnClassifier' object has no attribute 'load_models'：https://github.com/automl/auto-sklearn/issues/1061   ；   
+
+
+
 
 
 
