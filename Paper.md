@@ -10,4 +10,4 @@ https://www.zhihu.com/question/31555786/answer/70089489
 5. 『干货』中科院学长分享高效科研的基本操作: https://www.bilibili.com/video/BV1eu411d7fN
 6. CCF：https://www.ccf.org.cn/Academic_Evaluation/AI/
 7. SCI-HUB: https://sci-hub.hkvisa.net/
-8. 
+8. LetPub: https://www.letpub.com.cn/index.php?page=journalapp&view=search
