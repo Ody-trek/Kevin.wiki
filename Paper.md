@@ -8,6 +8,6 @@ https://www.zhihu.com/question/31555786/answer/70089489
           小木虫：http://muchong.com/bbs/   ;  http://muchong.com/
 4. 模式识别大事件论文：https://www.jiqizhixin.com/graph/technologies/4676abd4-83e5-47a9-a955-40fe94535398
 5. 『干货』中科院学长分享高效科研的基本操作: https://www.bilibili.com/video/BV1eu411d7fN
-6. 
+6. CCF：https://www.ccf.org.cn/Academic_Evaluation/AI/
 7. 
 8. 
