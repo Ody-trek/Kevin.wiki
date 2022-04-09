@@ -11,3 +11,11 @@ https://www.zhihu.com/question/31555786/answer/70089489
 6. CCF：https://www.ccf.org.cn/Academic_Evaluation/AI/
 7. SCI-HUB: https://sci-hub.hkvisa.net/
 8. LetPub: https://www.letpub.com.cn/index.php?page=journalapp&view=search
+9. 如何看出一篇论文的期刊或会议等级？：https://blog.csdn.net/a1920993165/article/details/115426066
+10. 
+11. 
+12. 
+13. 
+14. 
+15. 
+16. 
