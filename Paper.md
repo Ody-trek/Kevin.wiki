@@ -13,7 +13,7 @@ https://www.zhihu.com/question/31555786/answer/70089489
 8. LetPub: https://www.letpub.com.cn/index.php?page=journalapp&view=search
 9. 如何看出一篇论文的期刊或会议等级？：https://blog.csdn.net/a1920993165/article/details/115426066
 10. Conference Partner (会伴)： https://www.myhuiban.com/
-11. 
+11. 一文介绍新版Web of science的亮点！https://baijiahao.baidu.com/s?id=1709024845576121534&wfr=spider&for=pc
 12. 
 13. 
 14. 
