@@ -36,7 +36,7 @@ scikit-learn 中文版：https://sklearn.apachecn.org/
 33. K-Fold 交叉验证 (Cross-Validation)的理解与应用: https://www.cnblogs.com/xiaosongshine/p/10557891.html?ivk_sa=1024320u
 34. Auto-sklearn on Windows 10 with Ubuntu Bash Shell： https://github.com/automl/auto-sklearn/issues/431
 35. 斯坦福CS231n学习笔记(8)神经网络训练与注意点：https://www.zybuluo.com/hanxiaoyang/note/442863
-36. 
+36. 卷积神经网络为什么具有平移不变性？：https://www.pianshen.com/article/69471002721/
 37. 
 38. 
 39. 
