@@ -5,3 +5,5 @@
 [Mixed Pooling for Convolutional Neural Networks](https://link.springer.com/content/pdf/10.1007/978-3-319-11740-9_34.pdf)
 
 [Dropout](https://www.jmlr.org/papers/volume15/srivastava14a/srivastava14a.pdf?utm_content=buffer79b43&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer,)
+
+[DROPOUT AS DATA AUGMENTATION](https://arxiv.org/pdf/1506.08700.pdf)
