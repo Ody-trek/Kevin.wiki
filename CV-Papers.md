@@ -7,3 +7,12 @@
 [Dropout](https://www.jmlr.org/papers/volume15/srivastava14a/srivastava14a.pdf?utm_content=buffer79b43&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer,)
 
 [DROPOUT AS DATA AUGMENTATION](https://arxiv.org/pdf/1506.08700.pdf)
+
+[AlexNet](https://papers.nips.cc/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf)
+
+
+
+
+
+
+
