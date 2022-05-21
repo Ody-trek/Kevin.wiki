@@ -18,6 +18,8 @@
 
 [LeNet](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 
+[Neocognitron](https://www.rctn.org/bruno/public/papers/Fukushima1980.pdf)
+
 
 
 
