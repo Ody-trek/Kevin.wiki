@@ -12,6 +12,7 @@ Git：
 1. 两种方法上传本地文件到github： https://www.jianshu.com/p/c70ca3a02087
 2. Gitbook教程（小白入坑gitbook全过程）：https://www.jianshu.com/p/0388d8bb49a7
 3. GitBook 从懵逼到入门：https://blog.csdn.net/lu_embedded/article/details/81100704
+4. 游戏学github：https://learngitbranching.js.org/?locale=zh_CN
 
 
 计算机知识：
